@@ -67,6 +67,7 @@ section{padding:92px 0}
 .logo-row img.logo-tall{max-height:96px}
 .logo-row img.logo-wide{max-height:58px}
 .logo-row a:hover img{opacity:1}
+.clients-note{max-width:680px;margin:40px auto 0;text-align:center;color:var(--ink-dim);font-size:1.02rem;line-height:1.6}
 /* CARDS */
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .card{background:#fff;border:1px solid var(--paper-line);border-radius:var(--radius);padding:30px 28px 26px;box-shadow:0 2px 16px rgba(14,42,69,0.05);transition:transform .15s ease,box-shadow .2s ease;position:relative;overflow:hidden}
@@ -199,6 +200,7 @@ footer{background:var(--night-deep);color:var(--mist);padding:44px 0;border-top:
   .logo-row{grid-template-columns:repeat(2,1fr);gap:28px 24px}
   .logo-row img{max-height:56px}
   .logo-row img.logo-tall{max-height:72px}
+  .clients-note{margin-top:30px;font-size:0.98rem;text-align:left}
   .logo-row img.logo-wide{max-height:44px}
   .cards,.steps{grid-template-columns:1fr}
   .card-wide{grid-column:span 1}
